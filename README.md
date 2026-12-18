@@ -1,13 +1,20 @@
 # k-vigicrues
 
 [![Latest Release](https://img.shields.io/github/v/tag/kalisio/k-vigicrues?sort=semver&label=latest)](https://github.com/kalisio/k-vigicrues/releases)
-[![CI](https://github.com/kalisio/k-vigicrues/actions/workflows/main.yaml/badge.svg)](https://github.com/kalisio/k-vigicrues/actions/workflows/main.yaml)
-[![Quality Gate Status](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-k-vigicrues&metric=alert_status&token=sqb_cdce2ee6e7404852f3ba469081586bb17a8b643c)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-k-vigicrues)
-[![Maintainability Issues](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-k-vigicrues&metric=software_quality_maintainability_issues&token=sqb_cdce2ee6e7404852f3ba469081586bb17a8b643c)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-k-vigicrues)
-[![Coverage](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-k-vigicrues&metric=coverage&token=sqb_cdce2ee6e7404852f3ba469081586bb17a8b643c)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-k-vigicrues)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A [Krawler](https://kalisio.github.io/krawler/) based service to download data from French flood warning system [Vigicrues](https://www.vigicrues.gouv.fr/)
+
+
+> [!IMPORTANT]
+> This job has moved to the [`krawler-ekosystem`](https://github.com/kalisio/krawler-ekosystem) monorepo.
+>
+> Please use and follow the version maintained in [`packages/krawler-vigicrues`](https://github.com/kalisio/krawler-ekosystem/tree/master/packages/krawler-vigicrues) from now on.
+>
+> This repository is no longer maintained.
+
+
+<details> <summary>Legacy documentation</summary>
 
 To get support from **Vigicrues**, use the following contact address: <vigicrues@developpement-durable.gouv.fr>
 
@@ -34,13 +41,19 @@ We personally use [Kargo](https://kalisio.github.io/kargo/) to deploy the servic
 
 Please refer to [contribution section](./CONTRIBUTING.md) for more details.
 
+</details>
+
 ## License
 
 Licensed under the [MIT license](LICENSE).
 
-Copyright (c) 2017-20xx [Kalisio](https://kalisio.com)
-
-[![Kalisio](https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-black-256x84.png)](https://kalisio.com)
+Copyright (c) 2017-present [Kalisio](https://kalisio.com)
 
 
-
+<a href="https://kalisio.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg">
+    <img alt="Kalisio" src="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg" height="96">
+  </picture>
+</a>
